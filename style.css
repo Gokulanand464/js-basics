@@ -1,0 +1,22 @@
+.box{
+     display: flex;
+
+    justify-content: center;
+    width: 400px;
+    height: 500px;
+    background-color: rgb(15, 15, 16);
+    border: 5px rgb(22, 219, 75) solid;
+    margin:auto;
+    color: white;
+    border-radius: 15px;
+    
+}
+.abc{
+    font-size: 20px;
+    position: absolute;
+    top: 50px;
+}
+p{
+    text-align: center;
+    font-size: 25px;
+}
